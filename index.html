@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hava Durumu Uygulaması</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-cloud-sun"></i> Hava Durumu</h1>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Şehir giriniz (Ör: İstanbul)">
+            <button id="searchBtn"><i class="fas fa-search"></i> Ara</button>
+        </div>
+        
+        <div class="weather-card" id="weatherCard">
+            <div class="weather-icon" id="weatherIcon">
+                <i class="fas fa-sun"></i>
+            </div>
+            
+            <div class="weather-details">
+                <h2 id="cityName">İstanbul</h2>
+                <div class="weather-date" id="weatherDate">31 Temmuz Perşembe</div>
+                <div class="weather-description" id="weatherDesc">Açık</div>
+                <div id="temperature">24°C</div>
+            </div>
+            
+            <div class="weather-stats">
+                <div>
+                    <i class="fas fa-moon"></i>
+                    <span>Gece</span>
+                    <span id="nightTemp">-</span>
+                </div>
+                <div>
+                    <i class="fas fa-tint"></i>
+                    <span>Nem</span>
+                    <span id="humidity">65%</span>
+                </div>
+                <div>
+                    <i class="fas fa-temperature-high"></i>
+                    <span>Hissedilen</span>
+                    <span id="feelsLike">26°C</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="forecast-container" id="forecastContainer">
+        </div>
+        
+        <div class="navigation-buttons">
+            <button id="prevDay"><i class="fas fa-arrow-left"></i> Önceki</button>
+            <button id="nextDay">Sonraki <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>

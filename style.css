@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a2980, #26d0ce);
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* dikey ortalama */
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+    transition: background 1s ease;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: none;
+    padding: 15px; /* küçültüldü */
+    width: 100%;
+    max-width: 600px; /* daha dar yapıldı */
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.header {
+    margin-bottom: 15px; /* küçültüldü */
+}
+
+.header h1 {
+    color: #2c3e50;
+    font-size: 1.8rem; /* küçültüldü */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header h1 i {
+    color: #3a7bd5;
+    animation: pulse 2s infinite;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px; /* küçültüldü */
+}
+
+.search-box input {
+    padding: 10px 15px; /* küçültüldü */
+    width: 100%;
+    border: none;
+    border-radius: 50px;
+    background: #f1f5f9;
+    font-size: 1rem;
+}
+
+.search-box button {
+    padding: 10px 18px;
+    background: linear-gradient(to right, #3a7bd5, #00d2ff);
+    border: none;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.weather-card {
+    background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+    border-radius: 20px;
+    padding: 15px; /* küçültüldü */
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    height: 0;
+    overflow: hidden;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.weather-card.show {
+    opacity: 1;
+    height: auto;
+    transform: translateY(0);
+    margin-bottom: 15px; /* küçültüldü */
+}
+
+.weather-icon {
+    font-size: 4rem; /* küçültüldü */
+    margin-bottom: 10px; /* küçültüldü */
+}
+
+.weather-details h2 {
+    font-size: 1.6rem; /* küçültüldü */
+    margin-bottom: 3px;
+}
+
+.weather-date {
+    font-size: 1rem;
+    margin-bottom: 10px; /* küçültüldü */
+}
+
+#temperature {
+    font-size: 3rem; /* küçültüldü */
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.weather-description {
+    font-size: 1.1rem; /* küçültüldü */
+    margin-bottom: 15px;
+}
+
+.weather-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px; /* küçültüldü */
+    margin-top: 15px; /* küçültüldü */
+}
+
+.weather-stats div {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px; /* küçültüldü */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.weather-stats i {
+    font-size: 1.4rem; /* küçültüldü */
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px; /* küçültüldü */
+    gap: 10px;
+}
+
+.navigation-buttons button {
+    padding: 8px 15px;
+    font-size: 0.9rem; /* küçültüldü */
+    border-radius: 40px;
+}
+
+.forecast-container {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px; /* küçültüldü */
+    overflow-x: auto;
+    padding: 5px;
+    justify-content: center; /* her zaman ortala */
+    scrollbar-width: none;
+}
+.forecast-container::-webkit-scrollbar {
+    display: none;
+}
+
+.forecast-day {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 10px; /* küçültüldü */
+    min-width: 80px; /* küçültüldü */
+}
+
+.forecast-day i {
+    font-size: 1.5rem; /* küçültüldü */
+}
+
+.day-name {
+    font-size: 0.9rem; /* küçültüldü */
+}
+
+.day-date {
+    font-size: 0.8rem; /* küçültüldü */
+}
+
+.forecast-temp {
+    font-size: 1rem; /* küçültüldü */
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
